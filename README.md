@@ -15,7 +15,7 @@
 - **GitHub repository:** `https://github.com/vistula-team-project-73495/Building-Intelligent-Recommendation-Systems`
 - **YouTube recording:** `https://youtu.be/wxEd3mRsttE`
 - **Editable PowerPoint:** `https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fvistula-team-project-73495%2FBuilding-Intelligent-Recommendation-Systems%2Frefs%2Fheads%2Fmain%2Fpresentation.pptx&wdOrigin=BROWSELINK`
-- **PDF presentation:** `presentation.pdf`
+- **PDF presentation:** `https://github.com/vistula-team-project-73495/Building-Intelligent-Recommendation-Systems/blob/main/presentation.pdf`
 
 Each student must publish a complete copy of the shared repository under their own course GitHub account and submit their own repository URL, the shared YouTube video URL, and the direct PowerPoint URL in Platon.
 
