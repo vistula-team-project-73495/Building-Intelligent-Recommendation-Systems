@@ -1,0 +1,19 @@
+# Java build output
+target/
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Local database and runtime files
+examples/recommendation-service/data/*.sqlite3
+examples/recommendation-service/data/*.db
+
+# Generated narrated audio/video
+/audio/
+*.mp3
+*.wav
+*.m4a
+lecture-slideshow.mp4
