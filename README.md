@@ -12,7 +12,7 @@
 
 ## Submission Links
 
-- **GitHub repository:** `ADD_YOUR_INDIVIDUAL_GITHUB_REPOSITORY_URL`
+- **GitHub repository:** `https://github.com/vistula-team-project-73495/Building-Intelligent-Recommendation-Systems`
 - **YouTube recording:** `https://youtu.be/wxEd3mRsttE`
 - **Editable PowerPoint:** `ADD_DIRECT_GITHUB_PPTX_URL`
 - **PDF presentation:** `presentation.pdf`
